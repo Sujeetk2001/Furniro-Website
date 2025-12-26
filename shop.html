@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/fontawesome.min.css" integrity="sha512-v8QQ0YQ3H4K6Ic3PJkym91KoeNT5S3PnDKvqnwqFD1oiqIl653crGZplPdU5KKtHjO0QKcQ2aUlQZYjHczkmGw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+    <nav class="flex">
+        <div class="logo flex">
+            <img src="logo.png" alt="logo">
+            <h1>Furniro</h1>
+        </div>
+        <div class="nav-links">
+            <ul class="flex">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            </div>
+            <div class="icons flex">
+                <i class="fa-regular fa-user"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+    </nav>
+
+    <header>
+        <span class="lighter">Home</span><i class="fa-solid fa-angle-right"></i>
+        <span class="lighter">Shop</span><i class="fa-solid fa-angle-right"></i>
+        <span>|</span>
+        <span>Asgaard sofa</span>
+    </header>
+
+    <!-- Cart section  -->
+
+<section class="containerbox">
+
+  <!-- LEFT IMAGE SECTION -->
+  <div class="image-section">
+    <div class="thumbnails">
+      <img src="smallimage1.png" />
+      <img src="smallimage2.png" />
+      <img src="smallimage3.png" />
+      <img src="smallimage4.png" />
+    </div>
+
+    <div class="main-image">
+      <img id="mainImg" src="bigimage.png" />
+    </div>
+  </div>
+
+  <!-- RIGHT CONTENT SECTION -->
+  <div class="content">
+    <h1>Asgaard sofa</h1>
+    <p class="price">Rs. 250,000.00</p>
+
+    <div class="rating">
+      ⭐⭐⭐⭐⭐
+      <span> | 5 Customer Review</span>
+    </div>
+
+    <p class="descrip">
+      Setting the bar as one of the loudest speakers in its class, the Kilburn
+      is a compact, stout-hearted hero with a well-balanced audio which boasts
+      a clear midrange and extended highs.
+    </p>
+
+    <!-- SIZE -->
+    <div class="option">
+      <p>Size</p>
+      <div class="btn-group">
+        <button class="active">L</button>
+        <button>XL</button>
+        <button>XS</button>
+      </div>
+    </div>
+
+    <!-- COLOR -->
+    <div class="option">
+      <p>Color</p>
+      <div class="colors">
+        <span class="purple"></span>
+        <span class="black"></span>
+        <span class="gold"></span>
+      </div>
+    </div>
+
+    <!-- QUANTITY -->
+    <div class="cart">
+      <div class="qty">
+        <button onclick="changeQty(-1)">-</button>
+        <span id="qty">1</span>
+        <button onclick="changeQty(1)">+</button>
+      </div>
+
+      <button class="add">Add To Cart</button>
+      <button class="compare">+ Compare</button>
+    </div>
+
+    <hr />
+
+    <div class="meta">
+      <p><strong>SKU:</strong> SS001</p>
+      <p><strong>Category:</strong> Sofas</p>
+      <p><strong>Tags:</strong> Sofa, Chair, Home, Shop</p>
+    </div>
+  </div>
+
+</section>
+
+    <!-- Description section  -->
+
+    <section class="container1">
+    <div class="tabs">
+        <a href="#" class="tab active">Description</a>
+        <a href="#" class="tab">Additional Information</a>
+        <a href="#" class="tab">Reviews [5]</a>
+    </div>
+
+    <div class="content1">
+        <p>Embodying the raw, wayward spirit of rock 'n' roll, the Kilburn portable active stereo speaker takes the unmistakable look and sound of Marshall, unplugs the chords, and takes the show on the road.</p>
+        <p>Weighing in under 7 pounds, the Kilburn is a lightweight piece of vintage styled engineering. Setting the bar as one of the loudest speakers in its class, the Kilburn is a compact, stout-hearted hero with a well-balanced audio which boasts a clear midrange and extended highs for a sound that is both articulate and pronounced.</p>
+    </div>
+
+    <div class="image-grid">
+        <div class="img-wrapper">
+            <img src="sofa1.png" alt="Sofa Front View">
+        </div>
+        <div class="img-wrapper">
+            <img src="sofa2.png" alt="Sofa Side View">
+        </div>
+    </div>
+</section>
+
+
+        <!-- product section  -->
+
+    <section class="product">
+        <h1>Related Products</h1>
+        <div class="parent">
+            <div class="child">
+                <img src="image1.png" alt="">
+                <h4>Syltherine</h4>
+                <p>Stylish cafe chair</p>
+                <h6>Rp 2.500.000 <span>Rp. 3.500.000</span></h6>
+                <div class="discount">-30%</div>
+            </div>
+
+             <div class="child">
+                <div class="overlay">
+                    <button>Add to Cart</button>
+                    <div class="action">
+                        <span><i class="fa-solid fa-share-nodes"></i> Share</span>
+                        <span><i class="fa-solid fa-left-right"></i> Compare</span>
+                        <span><i class="fa-regular fa-heart"></i> Like</span>
+                    </div>
+                </div>
+                <img src="image2.png" alt="">
+                <h4>Leviosa</h4>
+                <p>Stylish cafe chair</p>
+                <h6>Rp 2.500.000</h6>
+            </div>
+
+             <div class="child">
+                <img src="image3.png" alt="">
+                <h4>Lolito</h4>
+                <p>Luxury big sofa</p>
+                <h6>Rp 7.000.000 <span>Rp 14.000.000</span></h6>
+                <div class="discount">-50%</div>
+            </div>
+
+             <div class="child">
+                <img src="image4.jpg" alt="">
+                <h4>Respira</h4>
+                <p>Outdoor bar table and stool</p>
+                <h6>Rp 500.000</h6>
+                <div class="new">New</div>
+                
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <div class="col">
+                <h3>Funiro.</h3>
+                <p>400 University Drive Suite 200 Coral <br>Gables,<br> FL 33134 USA</p>
+            </div>
+
+            <div class="col">
+                <h5>Links</h5>
+                <ul>
+                    <li>Home</li>
+                    <li>Shop</li>
+                    <li>About</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+
+            <div class="col">
+                <h5>Help</h5>
+                <ul>
+                    <li>Payment Options</li>
+                    <li>Returns</li>
+                    <li>Privacy Policies</li>
+
+                </ul>
+            </div>
+
+            <div class="col">
+               <h5>Newsletter</h5>
+               <input type="email" placeholder="Enter your email address">
+               <button>SUBSCRIBE</button>
+            </div>
+        </div>
+        <div class="last">
+            <p>2023 furnio. All rights reverved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
